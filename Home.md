@@ -8,5 +8,18 @@ Some script cheats:
 
 If the FILENAME output from wrf doesn't have HGT, XLAT, XLON in it, you can use the following to get these from a wrfinput_d01 file instead:
 
-    viking_lander_fits/simulations/viking_lander.py FILENAME --use_wrfinput
+    viking_lander_fits/simulations/viking_lander.py --use_wrfinput FILENAME
 
+If L_S is not in the output file, you can created it from Times:
+
+    viking_lander_fits/simulations/viking_lander.py --get_ls_from_Times FILENAME
+
+If you want to average over intervals in the file (i.e. the output is 24 times a day and you want daily average):
+
+    viking_lander_fits/simulations/viking_lander.py --average_over 24 FILENAME
+
+All of these put the output in a file "mars_lander_pressure.data"
+
+### To make plots from simulated pressure output:
+
+    viking_lander_fits/python/plot.py plot-data 
