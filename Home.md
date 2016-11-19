@@ -2,7 +2,7 @@ Some script cheats:
 
 ### To make simulated lander output:
 
-FILENAME here is something like auxhist4_d01... or wrfout_d01...
+FILENAME here is a file or list of files like auxhist4_d01... or wrfout_d01...
 
     viking_lander_fits/simulations/viking_lander.py FILENAME
 
@@ -22,4 +22,16 @@ All of these put the output in a file "mars_lander_pressure.data"
 
 ### To make plots from simulated pressure output:
 
-    viking_lander_fits/python/plot.py plot-data 
+    viking_lander_fits/python/plot.py plot-data LANDER_FILES --lander XXX --output YYY
+
+where:
+
+LANDER_FILES is the output of the prior step (so something like mars_lander_pressure.data or a list from different directories like run1/lander.data run2/lander.data etc).
+
+XXX = vl1, vl2, msl, phx or mpf
+
+YYY = whatever_you_want.png
+
+e.g.:
+
+    viking_lander_fits/python/plot.py plot-data lev53/mars_lander_pressure.data lev44/landers.data lev41/mars_lander_pressure.data --lander mpf --output all_mpf.png
