@@ -2,7 +2,7 @@ Welcome to the viking_lander_fits wiki!
 
 Some script cheats:
 
-To make simulated lander output:
+### To make simulated lander output:
 
     viking_lander_fits/simulations/viking_lander.py FILENAME
 
