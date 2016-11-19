@@ -1,8 +1,8 @@
-Welcome to the viking_lander_fits wiki!
-
 Some script cheats:
 
 ### To make simulated lander output:
+
+FILENAME here is something like auxhist4_d01... or wrfout_d01...
 
     viking_lander_fits/simulations/viking_lander.py FILENAME
 
