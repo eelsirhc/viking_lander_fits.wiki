@@ -18,6 +18,10 @@ If you want to average over intervals in the file (i.e. the output is 24 times a
 
     viking_lander_fits/simulations/viking_lander.py --average_over 24 FILENAME
 
+If you have output from a non-regular lat/lon version of WRF (e.g. rotated pole) or output from MPAS, you can use a (MUCH slower) landing site location interpolator (uses scipy.interpolate.griddata) using:
+
+    viking_lander_fits/simulations/viking_lander.py --not_simple_lat_lon FILENAME
+
 All of these put the output in a file "mars_lander_pressure.data"
 
 ### To make plots from simulated pressure output:
